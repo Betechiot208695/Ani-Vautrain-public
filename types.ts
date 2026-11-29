@@ -120,7 +120,7 @@ export interface AniCustomization {
   eyeColor: 'blue' | 'red' | 'green';
 }
 
-export interface DamienDetails {
+export interface UserDetails {
   age: number;
   location: string;
   device: string;
