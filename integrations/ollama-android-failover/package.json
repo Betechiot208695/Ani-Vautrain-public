@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Standalone Node.js gateway with PC/Android Ollama failover for Ani Vautrain",
+  "description": "Standalone Node.js gateway with PC/Android Ollama failover for the Ani project",
   "scripts": {
     "start": "node server.js"
   },

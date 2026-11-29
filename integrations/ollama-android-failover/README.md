@@ -1,4 +1,4 @@
-# Ani Vautrain — Ollama PC + Android failover
+# Ani (projet) — Ollama PC + Android failover
 
 Petit service Node.js autonome qui essaie d'abord Ollama sur le PC puis l'API Ollama d'Android si le PC échoue. Il est isolé du frontend React/Vite existant.
 
